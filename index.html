@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HRPA CHRL-KE Practice Exam | Pass Your Designation</title>
+<meta name="description" content="Free HRPA CHRL-KE practice exam with 90 questions across all 9 functional areas. Full explanations, score tracking, and area breakdown.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0d1f42;--navy2:#162d5a;--navy3:#1e3d7a;
+  --gold:#c8961e;--goldl:#f0c84a;--goldf:#fff3cc;
+  --cream:#faf8f3;--cream2:#f2efe6;--cream3:#e8e3d8;
+  --green:#1a6b4a;--greenl:#e6f4ee;--greend:#0e4530;
+  --red:#b83030;--redl:#fdeaea;
+  --blue:#2563c8;--bluel:#e8f0fd;--bluem:#1a47a0;
+  --amber:#b36b00;--amberl:#fff8e6;
+  --text:#1a1a2e;--muted:#6b7280;--border:#ddd8cc;
+  --white:#fff;--shadow:0 8px 32px rgba(13,31,66,.10);--shadowsm:0 2px 8px rgba(13,31,66,.07);
+  --radius:14px;--radiussm:10px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);min-height:100vh;line-height:1.5}
+
+/* ===== NAV ===== */
+nav{position:sticky;top:0;z-index:100;background:rgba(13,31,66,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-family:'Playfair Display',serif;font-size:18px;color:#fff;font-weight:700;letter-spacing:-.02em}
+.nav-logo span{color:var(--goldl)}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.nav-btn{font-size:12px;font-weight:600;padding:7px 16px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:transparent;color:rgba(255,255,255,.8);cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .15s;letter-spacing:.02em}
+.nav-btn:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav-btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.nav-btn.gold:hover{background:#a87a10}
+
+/* ===== HERO ===== */
+.hero{background:var(--navy);padding:64px 24px 0;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:700px;height:400px;background:radial-gradient(ellipse,rgba(200,150,30,.2) 0%,transparent 65%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:60px;background:linear-gradient(to bottom,transparent,var(--cream));pointer-events:none}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(200,150,30,.15);border:1px solid rgba(200,150,30,.3);border-radius:20px;padding:6px 18px;margin-bottom:20px}
+.hero-eyebrow span{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--goldl)}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(30px,5vw,54px);color:#fff;font-weight:900;line-height:1.15;margin-bottom:16px;max-width:700px;margin-left:auto;margin-right:auto}
+.hero h1 em{font-style:italic;color:var(--goldl)}
+.hero-sub{font-size:16px;color:rgba(255,255,255,.6);max-width:500px;margin:0 auto 36px;font-weight:300;line-height:1.7}
+.hero-cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+.hero-cta{font-size:15px;font-weight:600;padding:14px 32px;border-radius:12px;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .18s;text-decoration:none;display:inline-block}
+.hero-cta.primary{background:var(--gold);color:#fff;box-shadow:0 4px 20px rgba(200,150,30,.4)}
+.hero-cta.primary:hover{background:#a87a10;transform:translateY(-1px)}
+.hero-cta.outline{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:rgba(255,255,255,.85)}
+.hero-cta.outline:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+
+/* ===== SCOREBOARD (sticky) ===== */
+.scoreboard{background:var(--navy2);display:flex;justify-content:center;border-bottom:1px solid rgba(255,255,255,.06);flex-wrap:wrap}
+.sb-item{padding:14px 28px;text-align:center;border-right:1px solid rgba(255,255,255,.07);min-width:100px}
+.sb-item:last-child{border-right:none}
+.sb-num{font-size:24px;font-weight:700;display:block;line-height:1;margin-bottom:3px;font-family:'DM Sans',sans-serif}
+.sb-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.4)}
+.sb-num.gold{color:var(--goldl)}
+.sb-num.green{color:#4ade80}
+.sb-num.red{color:#f87171}
+.sb-num.white{color:#fff}
+
+/* ===== MAIN CONTAINER ===== */
+.container{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+
+/* ===== AREA FILTER TABS ===== */
+.section-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.tabs-wrap{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tab{font-size:12px;font-weight:600;padding:7px 16px;border-radius:20px;border:1.5px solid var(--border);background:var(--white);cursor:pointer;color:var(--muted);transition:all .15s;font-family:'DM Sans',sans-serif;white-space:nowrap}
+.tab:hover{border-color:var(--navy);color:var(--navy)}
+.tab.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* ===== MODE TOGGLE ===== */
+.mode-row{display:flex;gap:10px;align-items:center;margin-bottom:24px;flex-wrap:wrap}
+.mode-toggle{display:flex;background:var(--white);border:1.5px solid var(--border);border-radius:12px;overflow:hidden}
+.mode-opt{padding:9px 22px;font-size:13px;font-weight:600;border:none;cursor:pointer;background:transparent;color:var(--muted);transition:all .15s;font-family:'DM Sans',sans-serif}
+.mode-opt.active{background:var(--navy);color:#fff}
+.mode-hint{font-size:12px;color:var(--muted);font-style:italic}
+
+/* ===== PROGRESS ===== */
+.progress-wrap{margin-bottom:20px}
+.progress-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:7px;font-weight:500}
+.progress-track{height:6px;background:var(--cream3);border-radius:10px;overflow:hidden}
+.progress-fill{height:100%;border-radius:10px;background:linear-gradient(90deg,var(--navy3),var(--gold));transition:width .4s cubic-bezier(.4,0,.2,1)}
+
+/* ===== QUESTION CARD ===== */
+.q-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow);padding:36px 40px;margin-bottom:20px;animation:fadeUp .25s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.q-card{padding:22px 18px}}
+.q-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:20px}
+.badge{font-size:11px;font-weight:700;padding:4px 13px;border-radius:20px;letter-spacing:.03em;white-space:nowrap}
+.b-num{background:var(--cream2);color:var(--muted)}
+.b-area{background:var(--bluel);color:var(--bluem)}
+.b-ok{background:var(--greenl);color:var(--greend)}
+.b-err{background:var(--redl);color:var(--red)}
+.q-number{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.q-text{font-size:17px;font-weight:500;line-height:1.7;color:var(--text);margin-bottom:28px}
+
+/* ===== OPTIONS ===== */
+.options{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:flex-start;gap:14px;padding:15px 18px;border-radius:12px;border:2px solid var(--cream3);background:var(--cream);cursor:pointer;text-align:left;font-family:'DM Sans',sans-serif;font-size:14.5px;font-weight:400;color:var(--text);line-height:1.55;transition:border-color .15s,background .15s,transform .1s;width:100%}
+.opt:hover:not(.locked){border-color:var(--navy2);background:var(--bluel);transform:translateX(4px)}
+.opt-badge{width:30px;height:30px;border-radius:8px;background:var(--white);border:1.5px solid var(--cream3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;color:var(--muted);transition:all .15s;margin-top:2px}
+.opt.selected{border-color:var(--blue);background:var(--bluel)}
+.opt.selected .opt-badge{background:var(--blue);color:#fff;border-color:var(--blue)}
+.opt.correct{border-color:var(--green);background:var(--greenl)}
+.opt.correct .opt-badge{background:var(--green);color:#fff;border-color:var(--green)}
+.opt.incorrect{border-color:var(--red);background:var(--redl)}
+.opt.incorrect .opt-badge{background:var(--red);color:#fff;border-color:var(--red)}
+
+/* ===== EXPLANATION ===== */
+.explanation{margin-top:20px;padding:18px 22px;background:#f0f6ff;border-radius:12px;border-left:4px solid var(--blue);font-size:14px;line-height:1.75;color:#1e3060;display:none}
+.explanation.vis{display:block;animation:fadeUp .2s ease}
+.explanation b{color:var(--navy);font-weight:600}
+.showexp-btn{margin-top:14px;font-size:13px;font-weight:600;padding:9px 20px;border-radius:9px;border:1.5px solid var(--border);background:transparent;cursor:pointer;color:var(--muted);font-family:'DM Sans',sans-serif;display:none;transition:all .15s}
+.showexp-btn:hover{border-color:var(--navy);color:var(--navy);background:var(--bluel)}
+.showexp-btn.vis{display:inline-flex;align-items:center;gap:6px}
+
+/* ===== NAV BUTTONS ===== */
+.nav-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.nbtn{padding:12px 24px;border-radius:11px;border:1.5px solid var(--border);background:var(--white);font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);transition:all .15s;display:flex;align-items:center;gap:7px}
+.nbtn:hover{border-color:var(--navy);background:var(--cream2)}
+.nbtn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.nbtn.primary:hover{background:var(--navy2)}
+.nbtn.gold{background:var(--gold);color:#fff;border-color:var(--gold)}
+.nbtn.gold:hover{background:#a87a10}
+.nbtn.danger{color:var(--red);border-color:#e5c0c0}
+.nbtn.danger:hover{background:var(--redl);border-color:var(--red)}
+.spacer{flex:1}
+
+/* ===== RESULTS ===== */
+#result-screen{display:none}
+.result-hero{text-align:center;padding:48px 32px 36px;background:var(--white);border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:20px}
+.result-icon{font-size:60px;margin-bottom:16px;display:block}
+.result-pct{font-family:'Playfair Display',serif;font-size:72px;font-weight:900;color:var(--navy);line-height:1;margin-bottom:6px}
+.result-fraction{font-size:16px;color:var(--muted);margin-bottom:20px;font-weight:400}
+.result-pill{display:inline-block;font-size:15px;font-weight:600;padding:12px 28px;border-radius:50px;margin-bottom:0}
+.rpill-pass{background:var(--greenl);color:var(--greend)}
+.rpill-warn{background:var(--amberl);color:var(--amber)}
+.rpill-fail{background:var(--redl);color:var(--red)}
+
+.breakdown-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadowsm);padding:28px 32px;margin-bottom:20px}
+.breakdown-title{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:18px}
+.arow{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--cream2)}
+.arow:last-child{border-bottom:none}
+.arow-name{flex:1;font-size:14px;font-weight:500}
+.arow-bar-track{width:110px;height:7px;background:var(--cream3);border-radius:10px;overflow:hidden;flex-shrink:0}
+.arow-bar{height:100%;border-radius:10px;transition:width .5s ease}
+.arow-score{min-width:80px;text-align:right;font-size:13px;font-weight:700}
+.tip-card{background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:var(--radius);padding:28px 32px;color:#fff;margin-bottom:20px}
+.tip-card h3{font-family:'Playfair Display',serif;font-size:20px;margin-bottom:16px;color:var(--goldl)}
+.tip-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.tip-list li{font-size:14px;color:rgba(255,255,255,.78);line-height:1.6;display:flex;gap:10px}
+.tip-list li::before{content:'✦';color:var(--goldl);flex-shrink:0;margin-top:1px}
+.result-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding-top:8px}
+
+/* ===== EMPTY STATE ===== */
+.empty-state{text-align:center;padding:60px 20px;color:var(--muted)}
+.empty-state .big{font-size:48px;margin-bottom:12px}
+.empty-state p{font-size:15px}
+
+/* ===== FOOTER ===== */
+footer{background:var(--navy);color:rgba(255,255,255,.4);text-align:center;padding:24px;font-size:12px;margin-top:0}
+footer span{color:rgba(255,255,255,.65)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+  .sb-item{padding:12px 14px;min-width:70px}
+  .sb-num{font-size:18px}
+  .q-text{font-size:15px}
+  .opt{font-size:13.5px;gap:10px}
+  .arow-bar-track{width:70px}
+  .hero{padding:44px 20px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">CHRL<span>·</span>KE</div>
+  <div class="nav-actions">
+    <button class="nav-btn" onclick="document.getElementById('exam-section').scrollIntoView({behavior:'smooth'})">Start Exam</button>
+    <button class="nav-btn gold" onclick="showResults()">📊 My Score</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow"><span>✦ HRPA Certified Human Resources Leader</span></div>
+  <h1>Pass Your<br><em>CHRL-KE</em> Exam</h1>
+  <p class="hero-sub">90 practice questions across all 9 functional areas — with full explanations, score tracking, and a breakdown of exactly where to improve.</p>
+  <div class="hero-cta-row">
+    <a class="hero-cta primary" onclick="document.getElementById('exam-section').scrollIntoView({behavior:'smooth'});return false" href="#">Start Practising Now</a>
+    <a class="hero-cta outline" onclick="showResults();return false" href="#">View My Score</a>
+  </div>
+</div>
+
+<!-- SCOREBOARD -->
+<div class="scoreboard">
+  <div class="sb-item"><span class="sb-num gold">90</span><span class="sb-lbl">Questions</span></div>
+  <div class="sb-item"><span class="sb-num white" id="sb-answered">0</span><span class="sb-lbl">Answered</span></div>
+  <div class="sb-item"><span class="sb-num green" id="sb-correct">0</span><span class="sb-lbl">Correct</span></div>
+  <div class="sb-item"><span class="sb-num red" id="sb-wrong">0</span><span class="sb-lbl">Wrong</span></div>
+  <div class="sb-item"><span class="sb-num gold" id="sb-score">—</span><span class="sb-lbl">Score</span></div>
+</div>
+
+<!-- MAIN -->
+<div class="container" id="exam-section">
+
+  <!-- EXAM SCREEN -->
+  <div id="exam-screen">
+
+    <div class="mode-row">
+      <div class="mode-toggle">
+        <button class="mode-opt active" id="mo-study" onclick="setMode('study')">📖 Study Mode</button>
+        <button class="mode-opt" id="mo-exam" onclick="setMode('exam')">⏱ Exam Simulation</button>
+      </div>
+      <span class="mode-hint" id="mode-hint">Answers shown immediately after selecting</span>
+    </div>
+
+    <div class="section-label">Filter by functional area</div>
+    <div class="tabs-wrap">
+      <button class="tab active" onclick="filterArea('all')" id="f-all">All 9 Areas</button>
+      <button class="tab" onclick="filterArea('HR Planning')" id="f-HR Planning">HR Planning</button>
+      <button class="tab" onclick="filterArea('Recruitment')" id="f-Recruitment">Recruitment</button>
+      <button class="tab" onclick="filterArea('Learning')" id="f-Learning">Learning & Dev</button>
+      <button class="tab" onclick="filterArea('Compensation')" id="f-Compensation">Compensation</button>
+      <button class="tab" onclick="filterArea('OB')" id="f-OB">Org Behaviour</button>
+      <button class="tab" onclick="filterArea('OHS')" id="f-OHS">OHS</button>
+      <button class="tab" onclick="filterArea('Labour')" id="f-Labour">Labour Relations</button>
+      <button class="tab" onclick="filterArea('Finance')" id="f-Finance">Finance & Acct</button>
+      <button class="tab" onclick="filterArea('HR Mgmt')" id="f-HR Mgmt">HR Strategy</button>
+    </div>
+
+    <div style="height:24px"></div>
+
+    <div class="progress-wrap">
+      <div class="progress-meta">
+        <span id="prog-label">Question 1 of 90</span>
+        <span id="prog-pct">0% complete</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="prog-fill" style="width:1%"></div></div>
+    </div>
+
+    <div id="q-container"></div>
+
+    <div class="nav-row">
+      <button class="nbtn" onclick="prevQ()">&#8592; Previous</button>
+      <button class="nbtn primary" onclick="nextQ()">Next &#8594;</button>
+      <div class="spacer"></div>
+      <button class="nbtn gold" onclick="showResults()">📊 Results</button>
+      <button class="nbtn danger" onclick="resetAll()">↺ Reset</button>
+    </div>
+
+  </div>
+
+  <!-- RESULTS SCREEN -->
+  <div id="result-screen">
+    <div class="result-hero">
+      <span class="result-icon" id="r-icon">🏆</span>
+      <div class="result-pct" id="r-pct">—</div>
+      <div class="result-fraction" id="r-frac"></div>
+      <span class="result-pill" id="r-pill"></span>
+    </div>
+
+    <div class="breakdown-card">
+      <div class="breakdown-title">Score breakdown by functional area</div>
+      <div id="r-breakdown"></div>
+    </div>
+
+    <div class="tip-card">
+      <h3>✦ Tips to Pass the CHRL-KE</h3>
+      <ul class="tip-list">
+        <li>Aim for 70%+ in every area — the exam tests all 9 equally. Weak areas drag your total score.</li>
+        <li>Read every explanation carefully, even for questions you got right — understanding the <em>why</em> is what matters.</li>
+        <li>In exam simulation mode, build your time management skills — the real exam is 3.5 hours for 225 questions.</li>
+        <li>There are NO employment law questions on the CHRL-KE — those are tested in the separate CHRL Employment Law exam.</li>
+        <li>For finance questions, only simple calculations are needed. Focus on understanding concepts like ROI, depreciation, and working capital.</li>
+        <li>Labour Relations and OHS questions heavily test Ontario-specific legislation — know OHSA, Labour Relations Act, and WHMIS 2015.</li>
+      </ul>
+    </div>
+
+    <div class="result-actions">
+      <button class="nbtn primary" onclick="backToExam()">↩ Continue Studying</button>
+      <button class="nbtn gold" onclick="reviewWrong()">🔁 Review Wrong Answers</button>
+      <button class="nbtn danger" onclick="resetAll()">↺ Start Fresh</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>HRPA CHRL-KE Practice Exam &nbsp;·&nbsp; <span>90 Questions · 9 Functional Areas · Captus-Aligned</span><br>
+  For study purposes only. Not affiliated with HRPA or Captus Press.</p>
+</footer>
+
+<script>
+const QS=[
+  {area:"HR Planning",q:"An organization wants to forecast its HR needs for the next five years. Which technique involves analyzing historical trends to project future workforce requirements?",opts:["Markov analysis","Trend/ratio analysis","Nominal group technique","Delphi technique"],ans:1,exp:"<b>Trend/ratio analysis</b> uses historical data (e.g., the ratio of sales volume to number of employees) to project future headcount needs. Markov analysis tracks movement probabilities between job categories. Delphi and nominal group techniques gather expert opinions rather than extrapolating historical data."},
+  {area:"HR Planning",q:"A Markov analysis reveals that 20% of senior managers leave the organization each year. What is this rate called?",opts:["Accession rate","Turnover rate","Wastage rate","Attrition rate"],ans:2,exp:"In Markov analysis, the <b>wastage (exit) rate</b> is the probability of leaving a particular job category (exiting the organization). It is a key input to succession and workforce planning models — it tells planners how many people will need to be replaced at each level over the planning horizon."},
+  {area:"HR Planning",q:"Which workforce planning tool maps the probability of employee movement from one job level to another over a period of time?",opts:["Succession chart","Replacement chart","Markov transition matrix","Skills inventory"],ans:2,exp:"A <b>Markov transition matrix</b> (transition probability matrix) shows the likelihood of employees moving between job categories or leaving the organization. Replacement and succession charts identify specific individuals for positions, but do not model probabilistic flows across the entire workforce."},
+  {area:"HR Planning",q:"An HR manager calculates a turnover rate of 25% in the engineering department. If average headcount was 80 employees, how many separations occurred?",opts:["15","20","25","32"],ans:1,exp:"Turnover rate = (Separations ÷ Average headcount) × 100. Therefore: <b>Separations = 25% × 80 = 20 employees.</b> Always use average headcount (beginning + ending ÷ 2) unless instructed otherwise. This is a commonly tested calculation on the CHRL-KE."},
+  {area:"HR Planning",q:"Which of the following BEST describes the purpose of a skills inventory?",opts:["To identify upcoming retirements","To catalogue employee competencies, education, and experience","To forecast future workforce supply","To identify high-potential employees for promotion"],ans:1,exp:"A <b>skills inventory</b> is a database of current employee competencies, credentials, experience, languages, and development interests. It supports HR planning by establishing the baseline current supply of human capital — essential for any gap analysis between current state and future requirements."},
+  {area:"HR Planning",q:"A demand forecast shows an organization will need 50 additional software engineers in 3 years. A supply forecast shows only 20 can be developed internally. What HR strategy addresses this gap?",opts:["Job enrichment","External recruitment or outsourcing","Performance management","Organizational restructuring"],ans:1,exp:"When internal supply cannot meet forecasted demand, primary strategies are <b>external recruitment, contract workers, or outsourcing.</b> The gap analysis (demand 50 − internal supply 20 = 30 external hires) directly informs the staffing strategy and recruitment plan."},
+  {area:"HR Planning",q:"Which HR planning approach is most appropriate during an economic downturn where demand for labour is expected to decline?",opts:["Accelerate external recruitment","Implement workforce reduction strategies such as attrition, reduced hours, or layoffs","Increase succession planning programs","Expand job rotation initiatives"],ans:1,exp:"When forecasted labour demand is lower than supply (labour surplus), organizations implement <b>supply-reduction strategies:</b> voluntary attrition, early retirement incentives, reduced hours, or targeted layoffs. Expanding recruitment or development programs during a labour surplus would worsen the imbalance."},
+  {area:"HR Planning",q:"In HR planning, what does SWOT stand for?",opts:["Skills, Workforce, Output, Talent","Strengths, Weaknesses, Opportunities, Threats","Strategy, Workforce, Operations, Turnover","Succession, Workforce, Organization, Trends"],ans:1,exp:"<b>SWOT</b> = Strengths, Weaknesses, Opportunities, Threats. It is a strategic environmental scanning framework used in HR planning. Strengths and Weaknesses are internal factors; Opportunities and Threats are external factors. SWOT informs HR strategy formulation aligned with the broader business strategy."},
+  {area:"HR Planning",q:"Succession planning is BEST described as:",opts:["A process to identify and develop internal candidates for key roles","A compensation program for senior executives","A method to forecast workforce retirements","An emergency replacement plan for unexpected vacancies"],ans:0,exp:"<b>Succession planning</b> is a proactive, long-term process for identifying and systematically developing high-potential employees for critical leadership roles. It differs fundamentally from replacement planning (reactive, fills gaps after they occur) by building deliberate development pipelines."},
+  {area:"HR Planning",q:"An organization's environmental scan reveals the labour market for data scientists is extremely tight. This is a factor in which PESTLE category?",opts:["Political","Economic","Social","Technological"],ans:1,exp:"A tight labour market (low unemployment, high competition for specialized talent) is an <b>Economic</b> factor in PESTLE analysis. Technological factors would include automation or AI trends. Social factors include demographic shifts or workforce diversity patterns. Economic factors directly affect labour supply and wage costs."},
+
+  {area:"Recruitment",q:"Which selection method has consistently demonstrated the HIGHEST validity for predicting job performance?",opts:["Unstructured interviews","Reference checks","Structured interviews with behavioural questions","Personality tests alone"],ans:2,exp:"Research consistently shows <b>structured interviews</b> — with standardized, job-related questions, a predetermined scoring rubric, and consistent process for all candidates — have the highest validity among common selection tools. Unstructured interviews have low predictive validity due to interviewer bias and inconsistency."},
+  {area:"Recruitment",q:"A job analysis identifies the KSAOs required for a role. This output is BEST used to:",opts:["Determine compensation levels","Develop selection criteria and job descriptions","Plan workforce succession","Evaluate training effectiveness"],ans:1,exp:"Job analysis KSAOs (Knowledge, Skills, Abilities, Other characteristics) are the foundation for <b>developing selection criteria, job descriptions, and job specifications.</b> They ensure selection tools are job-related — a legal requirement — and create a defensible, valid selection process."},
+  {area:"Recruitment",q:"Cognitive ability tests in selection are valued primarily because:",opts:["They are culturally neutral","They predict learning ability and job performance across many roles","They are free from adverse impact","They measure specific technical skills"],ans:1,exp:"<b>Cognitive ability (GMA) tests</b> are among the strongest single predictors of job performance and training success, particularly for complex roles requiring problem-solving. However, they can produce adverse impact on some protected groups and must be professionally validated for the specific job."},
+  {area:"Recruitment",q:"Which interview type asks candidates to describe how they handled past situations, based on the premise that past behaviour predicts future behaviour?",opts:["Situational interview","Behavioural description interview","Panel interview","Stress interview"],ans:1,exp:"<b>Behavioural Description Interviews (BDI)</b> use STAR format: Situation, Task, Action, Result. They are based on the empirically supported principle that past behaviour is the best predictor of future behaviour. Situational interviews ask hypothetical 'What would you do if…?' questions about future scenarios."},
+  {area:"Recruitment",q:"A recruiter wants to avoid the 'halo effect' during interviews. What BEST describes this bias?",opts:["Judging all candidates the same way","Allowing one positive trait to positively influence the overall assessment","Favouring internal over external candidates","Over-weighting technical skills relative to soft skills"],ans:1,exp:"<b>Halo effect</b> occurs when a strong positive impression in one area (e.g., confident communication) causes the interviewer to rate the candidate highly in all other dimensions without independent assessment. The 'horn effect' is the reverse. Structured scoring rubrics with behavioural anchors are the most effective mitigation."},
+  {area:"Recruitment",q:"An employer uses a selection test that disproportionately screens out members of a protected group at a higher rate than the majority group. This is known as:",opts:["Systemic discrimination","Adverse impact","Constructive dismissal","Bona fide occupational requirement"],ans:1,exp:"<b>Adverse impact (disparate impact)</b> occurs when a facially neutral selection standard disproportionately eliminates members of a protected group. The 4/5ths (80%) rule is commonly used to detect it. Employers must demonstrate job-relatedness and business necessity to defend tools that produce adverse impact."},
+  {area:"Recruitment",q:"Which of the following is an advantage of INTERNAL recruitment?",opts:["Brings new ideas and diversity of thought","Eliminates the need for orientation","Lower cost and faster time-to-fill for known internal candidates","Guarantees a larger candidate pool"],ans:2,exp:"<b>Internal recruitment</b> is typically faster and less costly — the candidate is already employed, known culturally, and familiar with systems. Tradeoffs include a smaller candidate pool and potential for 'group think.' External recruitment brings fresh perspectives and diversity but has higher cost and longer timelines."},
+  {area:"Recruitment",q:"A realistic job preview (RJP) is valuable in recruitment because it:",opts:["Increases the size of the candidate pool","Reduces early turnover by setting accurate expectations","Ensures legal compliance with human rights","Replaces the need for onboarding"],ans:1,exp:"<b>Realistic Job Previews</b> proactively share both the positives AND genuine challenges of a role before hire. Research demonstrates that RJPs reduce early voluntary turnover: poor-fit candidates self-select out, and those who accept come with accurate expectations, leading to higher commitment and satisfaction."},
+  {area:"Recruitment",q:"Which selection tool provides the LOWEST predictive validity for future job performance?",opts:["Work samples","Structured interviews","Letters of reference","Cognitive ability tests"],ans:2,exp:"<b>Letters of reference</b> have consistently the lowest predictive validity in selection research. They are almost universally positive (references are selected by the candidate), lack standardization, and are highly subjective. Work samples and structured interviews have substantially higher predictive validity."},
+  {area:"Recruitment",q:"An organization uses competency-based job descriptions. What is the PRIMARY purpose?",opts:["To comply with pay equity legislation","To link selection criteria directly to behaviours required for success","To set compensation ranges","To define organizational hierarchy"],ans:1,exp:"<b>Competency-based job descriptions</b> define the observable behaviours and skills required for success — not just tasks. They feed directly into competency-based selection tools, performance management, and learning programs, creating a fully integrated talent management system aligned to organizational strategy."},
+
+  {area:"Learning",q:"Kirkpatrick's four-level model of training evaluation includes, in order:",opts:["Input, Process, Output, Outcome","Reaction, Learning, Behaviour, Results","Awareness, Understanding, Application, Transfer","Design, Delivery, Assessment, Follow-up"],ans:1,exp:"<b>Kirkpatrick's model:</b> Level 1 Reaction (satisfaction/engagement), Level 2 Learning (knowledge/skill acquired), Level 3 Behaviour (on-the-job application), Level 4 Results (organizational impact). Most organizations measure Level 1 (easy surveys) but few reach Level 3 or 4 where real ROI evidence lives."},
+  {area:"Learning",q:"A training needs assessment should FIRST identify:",opts:["The preferred delivery method","Performance gaps between current and required competencies","The training budget available","Individual learning style preferences"],ans:1,exp:"Training needs analysis flows: (1) Organizational analysis (strategic needs), (2) Task/job analysis (required KSAs), (3) Person analysis (who has the gap). <b>Identifying the performance gap</b> — the delta between current competency and required competency — must precede designing or delivering any training."},
+  {area:"Learning",q:"Which learning theory emphasizes that adults learn best when training is immediately applicable to real work problems and draws on their experience?",opts:["Behaviourism","Andragogy","Constructivism","Cognitivism"],ans:1,exp:"<b>Andragogy</b> (Malcolm Knowles) holds that adult learners: are self-directed, bring rich relevant experience, are problem-centred rather than subject-centred, are intrinsically motivated, and need to know why they are learning something. Training based on andragogic principles is practical, contextual, and experience-building."},
+  {area:"Learning",q:"Transfer of training refers to:",opts:["Moving employees to different roles after training","The degree to which learned skills are applied on the job","Sharing training materials with other departments","Outsourcing training to external providers"],ans:1,exp:"<b>Transfer of training</b> is the extent to which trainees apply what they learned back on the job. Key enablers include: supervisory support, opportunity to practice, reinforcement, and organizational climate. Transfer is ultimately what converts training investment into actual performance improvement."},
+  {area:"Learning",q:"A 360-degree feedback process is MOST useful for:",opts:["Setting compensation levels","Identifying development needs and improving self-awareness","Making promotion decisions","Evaluating training ROI"],ans:1,exp:"<b>360-degree feedback</b> gathers multi-rater input (supervisors, peers, direct reports, self). Its highest value is as a <b>development tool</b> — surfacing blind spots, improving self-awareness, and guiding development planning. Using 360 for compensation or promotion decisions typically causes raters to inflate scores, degrading data quality."},
+  {area:"Learning",q:"The ROI formula for training return on investment is:",opts:["(Net benefits / Training costs) × 100","(Training costs / Net benefits) × 100","(Net benefits − Training costs) / 100","(Gross revenue − Training costs) × 100"],ans:0,exp:"<b>Training ROI (%) = [(Net Programme Benefits − Programme Costs) / Programme Costs] × 100.</b> Net benefits = the monetary value of the performance improvement. This is Jack Phillips' Level 5 ROI model, extending Kirkpatrick. It requires isolating training's contribution from other performance factors."},
+  {area:"Learning",q:"Which of the following BEST describes on-the-job training (OJT)?",opts:["A formal classroom program delivered by HR","Training that occurs at the workstation through performing the actual job","A simulation exercise using virtual reality","Mentoring by an external executive coach"],ans:1,exp:"<b>OJT</b> involves learning by performing actual job tasks at the workstation, typically under the guidance of an experienced co-worker or supervisor. Advantages: immediate application, low direct cost, relevant context. Disadvantages: risk of passing on poor habits, productivity loss during learning period."},
+  {area:"Learning",q:"In a learning organization, a 'community of practice' is BEST described as:",opts:["A mandatory compliance training group","An informal network of employees who share knowledge around a common domain","A structured mentoring program","A formal project team"],ans:1,exp:"A <b>Community of Practice (CoP)</b> (Wenger & Lave) is a group of practitioners who share a passion for something they do and regularly interact to learn how to do it better. CoPs are informal, voluntary, and knowledge-driven — characteristic of organizations that prioritize continuous learning and knowledge management."},
+  {area:"Learning",q:"Succession planning and talent management are most closely linked to which learning activity?",opts:["Technical skills training","Compliance training","Leadership development programs","New employee orientation"],ans:2,exp:"<b>Leadership development programs</b> are the primary vehicle for building the pipeline identified in succession planning. They deliberately develop high-potential employees through stretch assignments, executive coaching, mentoring, action learning sets, and targeted skill-building for future senior roles."},
+  {area:"Learning",q:"An organization evaluates whether a supervisory skills program changed on-the-job behaviour. Which Kirkpatrick level is being assessed?",opts:["Level 1 — Reaction","Level 2 — Learning","Level 3 — Behaviour","Level 4 — Results"],ans:2,exp:"<b>Kirkpatrick Level 3 (Behaviour)</b> measures the degree to which participants apply what they learned when back on the job. Typically assessed 3–6 months post-training via observation, supervisor ratings, or 360-degree feedback. It is more difficult and expensive to measure than Levels 1 and 2 but much more meaningful."},
+
+  {area:"Compensation",q:"A job evaluation method that compares jobs to a predetermined hierarchy of benchmark job descriptions is called:",opts:["Point factor method","Job ranking","Job classification","Factor comparison"],ans:2,exp:"<b>Job classification (grading)</b> assigns jobs to pre-established grades based on comparison with grade-level descriptions. Job ranking simply orders all jobs from highest to lowest. Point factor assigns numerical points to compensable factors. Factor comparison uses benchmark jobs with assigned dollar values per factor."},
+  {area:"Compensation",q:"Pay equity legislation requires equal pay for:",opts:["Identical jobs performed by men and women","Work of equal value in a female-dominated job class compared to a male-dominated class","All employees in the same pay grade","Jobs with equal market rates"],ans:1,exp:"<b>Pay equity</b> (Ontario Pay Equity Act, federal Pay Equity Act) requires that jobs in female-dominated job classes receive equal compensation to comparable male-dominated classes of equal or comparable value. Value is assessed using compensable factors: skill, effort, responsibility, and working conditions."},
+  {area:"Compensation",q:"Which pay structure rewards skill acquisition rather than job tenure or title?",opts:["Traditional job-based pay","Broadbanding","Pay-for-knowledge / skill-based pay","Step increase system"],ans:2,exp:"<b>Pay-for-knowledge (skill-based pay)</b> compensates employees for the range, depth, and types of skills they have certified, rather than the specific job they hold. It encourages continuous learning, increases workforce flexibility, and supports team-based environments. Trade-off: higher labour costs as employees certify more skills."},
+  {area:"Compensation",q:"Compa-ratio is calculated as:",opts:["(Market rate / Job rate) × 100","(Employee's actual pay / Midpoint of pay range) × 100","(Maximum − Minimum) / Midpoint × 100","Employee pay / Average of all employees × 100"],ans:1,exp:"<b>Compa-ratio</b> = (Actual salary ÷ Pay range midpoint) × 100. A compa-ratio of 100 = paid exactly at midpoint. Below 100 = developing/new employee. Above 100 = experienced/high performer. HR managers use compa-ratios to guide merit increase decisions and identify pay equity issues."},
+  {area:"Compensation",q:"The 'range spread' in a pay structure is calculated as:",opts:["Maximum minus minimum salary","((Maximum − Minimum) / Minimum) × 100","The midpoint minus the minimum","The number of pay grades in the structure"],ans:1,exp:"<b>Range spread</b> = [(Maximum − Minimum) / Minimum] × 100. A 50% spread means the maximum is 50% higher than the minimum. Wider spreads (60–100%) are common in senior roles where performance and experience vary more. Narrower spreads are used for jobs with less performance variation."},
+  {area:"Compensation",q:"Which of the following is a NON-MONETARY component of total rewards?",opts:["Base salary","Performance bonus","Career development opportunities","Profit sharing"],ans:2,exp:"<b>Total rewards</b> encompasses monetary (base pay, variable pay, benefits) and non-monetary elements: recognition, work-life balance, career development, learning opportunities, work environment, and organizational culture. Non-monetary rewards are increasingly critical for attraction and retention, especially among newer workforce entrants."},
+  {area:"Compensation",q:"Broadbanding in pay structure design refers to:",opts:["Paying all employees in a department the same rate","Collapsing many narrow pay grades into fewer, wider salary bands","Providing flexible benefits","Using market data from many industries to set pay"],ans:1,exp:"<b>Broadbanding</b> consolidates many traditional narrow pay grades (e.g., 15 grades) into a smaller number of wide salary bands (e.g., 4 bands). It supports flatter organizational structures, facilitates lateral career moves, and reduces administrative burden. Trade-offs include less transparent pay progression and potential for pay compression."},
+  {area:"Compensation",q:"An organization's compensation philosophy states it will pay at the 75th percentile of the market. This is a:",opts:["Lag strategy","Lead strategy","Match strategy","Merit strategy"],ans:1,exp:"A <b>lead strategy</b> (paying above market, e.g., 75th percentile) is used to attract and retain top talent, reduce voluntary turnover, and signal that employees are highly valued. A lag strategy (below market) reduces cost but may struggle to attract talent. A match strategy targets the 50th percentile (median)."},
+  {area:"Compensation",q:"Variable pay programs that tie individual incentives directly to measurable output or performance are called:",opts:["Profit sharing","Gainsharing","Individual incentive / piece-rate plans","Merit pay increases"],ans:2,exp:"<b>Individual incentive plans (piece-rate)</b> pay a fixed amount per unit produced or action completed. They directly link individual effort to reward. Profit sharing distributes a portion of organizational profit. Gainsharing shares group-level productivity gains. Merit pay increases base salary based on performance ratings."},
+  {area:"Compensation",q:"A salary survey is PRIMARILY used to:",opts:["Set internal equity pay rates","Benchmark jobs against external market rates to set competitive pay","Evaluate the performance of the compensation system","Comply with pay equity legislation"],ans:1,exp:"<b>Salary surveys</b> collect compensation data from comparable employers to establish external market rates for benchmark jobs. They enable organizations to assess their competitive positioning and make decisions about their pay strategy (lead, match, or lag the market). They are the primary tool for external equity analysis."},
+
+  {area:"OB",q:"According to Herzberg's two-factor theory, which of the following is a MOTIVATOR (not a hygiene factor)?",opts:["Salary","Job security","Achievement and recognition","Company policy"],ans:2,exp:"Herzberg distinguished <b>hygiene factors</b> — salary, security, working conditions, supervision, company policy (whose presence prevents dissatisfaction but doesn't motivate) — from <b>motivators</b> — achievement, recognition, the work itself, responsibility, advancement (which genuinely increase satisfaction and drive performance)."},
+  {area:"OB",q:"Maslow's hierarchy places which need at the HIGHEST level?",opts:["Safety needs","Esteem needs","Social/belonging needs","Self-actualization"],ans:3,exp:"<b>Maslow's hierarchy:</b> Physiological → Safety → Social/Belonging → Esteem → Self-actualization. Self-actualization — reaching one's fullest potential, doing meaningful work — is at the apex. In organizational contexts, this translates to purposeful work, autonomy, mastery, and opportunities for personal growth."},
+  {area:"OB",q:"Which leadership theory suggests effective leaders adjust their style based on the development level and readiness of their followers?",opts:["Transactional leadership","Transformational leadership","Situational leadership (Hersey & Blanchard)","Path-goal theory"],ans:2,exp:"<b>Hersey & Blanchard's Situational Leadership</b> prescribes four leadership styles — Directing (S1), Coaching (S2), Supporting (S3), Delegating (S4) — matched to follower development levels D1–D4 (based on competence and commitment). The key insight: no single style is universally best; leaders must adapt to followers' readiness."},
+  {area:"OB",q:"Organizational citizenship behaviour (OCB) refers to:",opts:["Behaviours required by an employee's formal job description","Discretionary behaviours that benefit the organization beyond formal role requirements","Employees complying with all organizational policies","Behaviours that must be formally recognized and rewarded"],ans:1,exp:"<b>OCBs</b> are voluntary, extra-role behaviours (helping colleagues, civic virtue, conscientiousness, courtesy, sportsmanship) not formally required or rewarded. They substantially contribute to organizational effectiveness. High job satisfaction, commitment, and psychological safety are the strongest predictors of OCB frequency."},
+  {area:"OB",q:"The 'psychological contract' in employment refers to:",opts:["A formal written employment agreement","Unwritten mutual expectations and obligations between employer and employee","The probationary period agreement","A performance improvement plan"],ans:1,exp:"The <b>psychological contract</b> is the implicit set of beliefs about mutual obligations — what each party believes they have promised and are owed. Violations (e.g., broken promises about advancement, unexpected policy changes) lead to reduced commitment, trust breakdowns, increased voluntary turnover, and lower performance."},
+  {area:"OB",q:"Which conflict resolution style involves high concern for both one's own and the other party's interests?",opts:["Competing","Avoiding","Accommodating","Collaborating"],ans:3,exp:"<b>Thomas-Kilmann: Collaborating</b> = high assertiveness + high cooperativeness = win-win problem-solving. Competing = assertive/uncooperative (win-lose). Avoiding = unassertive/uncooperative (lose-lose). Accommodating = unassertive/cooperative (lose-win). Compromising = moderate on both dimensions (partial win-win)."},
+  {area:"OB",q:"High employee engagement is MOST strongly associated with which organizational outcome?",opts:["Lower base pay costs","Higher absenteeism","Improved productivity and reduced voluntary turnover","Greater demand for union representation"],ans:2,exp:"Extensive research (Gallup, Aon Hewitt) consistently links <b>high engagement</b> to improved productivity, customer satisfaction, quality outcomes, and significantly reduced voluntary turnover and absenteeism. Engagement is a leading indicator of performance — organizations in the top engagement quartile outperform those in the bottom quartile on nearly every business metric."},
+  {area:"OB",q:"According to equity theory, employee motivation is affected by:",opts:["The absolute size of their rewards","The perceived fairness of rewards relative to inputs compared to others","Their intrinsic interest in the task","The clarity of role expectations"],ans:1,exp:"<b>Adams' equity theory</b>: employees compare their own input/outcome ratio (effort/pay) to a relevant referent (peers, market, past self). Perceived inequity — whether feeling underpaid or overpaid — creates psychological tension motivating corrective action (e.g., reducing effort when underpaid, producing more when overpaid, seeking a transfer)."},
+  {area:"OB",q:"Which change management model involves three stages: unfreezing, changing, and refreezing?",opts:["Kotter's 8-step model","McKinsey 7-S framework","Lewin's change model","ADKAR model"],ans:2,exp:"<b>Kurt Lewin's three-stage model:</b> Unfreeze (create urgency, challenge the status quo, build readiness), Change (introduce new behaviours, processes, structures), Refreeze (reinforce, institutionalize, and embed the change). It is foundational but criticized as overly linear. Kotter's 8-step model provides more actionable implementation guidance."},
+  {area:"OB",q:"An organization undergoing major restructuring wants to minimize employee resistance. The MOST effective HR strategy is:",opts:["Implementing changes as quickly and secretly as possible","Communicating openly, involving employees, and providing genuine support","Announcing a salary freeze to signal seriousness","Mandating attendance at change briefings"],ans:1,exp:"Research on change management shows <b>transparent communication, meaningful employee involvement, and genuine support</b> (training, resources, counselling) are the most effective strategies for reducing resistance. Secrecy and speed amplify uncertainty and distrust. Participation in shaping change increases psychological ownership and buy-in."},
+
+  {area:"OHS",q:"The Internal Responsibility System (IRS) in OHS is based on the principle that:",opts:["Government inspectors are primarily responsible for workplace safety","Employers alone are responsible for all safety outcomes","Both employers and workers share responsibility for health and safety","Only supervisors are accountable for OHS compliance"],ans:2,exp:"The <b>IRS</b> (foundational to Ontario's OHSA and most Canadian OHS legislation) recognizes that workplace safety is a <b>shared responsibility</b> among employers, supervisors, and workers, each with specific duties. It also grants workers three fundamental rights: to know about hazards, to participate in safety, and to refuse unsafe work."},
+  {area:"OHS",q:"Under Ontario's OHSA, workers have THREE fundamental rights. These are:",opts:["Right to sue, right to compensation, right to return to work","Right to know, right to participate, right to refuse unsafe work","Right to privacy, right to training, right to benefits","Right to inspect, right to negotiate, right to discipline"],ans:1,exp:"The three worker rights under OHSA: (1) <b>Right to Know</b> — about workplace hazards (through training, labels, SDSs); (2) <b>Right to Participate</b> — through Joint Health and Safety Committees; (3) <b>Right to Refuse</b> — unsafe work without fear of reprisal. These rights are the cornerstone of the IRS."},
+  {area:"OHS",q:"A WHMIS 2015 Safety Data Sheet (SDS) MUST include:",opts:["Employee injury history and compensation claims","Hazard identification, composition, first aid measures, and handling/storage instructions","Annual injury statistics for the industry","Details of the employer's disability management program"],ans:1,exp:"Under <b>WHMIS 2015 (GHS-aligned)</b>, all SDSs must have 16 standardized sections: including hazard identification, composition, first aid measures, fire-fighting measures, handling and storage, exposure controls/PPE, physical and chemical properties, toxicological information, and regulatory information."},
+  {area:"OHS",q:"The hierarchy of controls for workplace hazards, from MOST to LEAST preferred, is:",opts:["PPE → Administrative → Engineering → Substitution → Elimination","Elimination → Substitution → Engineering → Administrative → PPE","Administrative → Engineering → PPE → Substitution → Elimination","Substitution → Elimination → Engineering → PPE → Administrative"],ans:1,exp:"<b>Hierarchy of controls (NIOSH):</b> 1) <b>Elimination</b> (remove the hazard entirely), 2) <b>Substitution</b> (replace with less hazardous), 3) <b>Engineering controls</b> (isolate people from hazard), 4) <b>Administrative controls</b> (change work practices), 5) <b>PPE</b> (protect the person — last resort). Higher-order controls eliminate the hazard at source; PPE merely protects against it."},
+  {area:"OHS",q:"A 'near miss' in occupational health and safety should be:",opts:["Ignored if no injury resulted","Reported and investigated to prevent a future incident","Only reported if it could have caused a serious injury","Documented but not investigated unless it recurs"],ans:1,exp:"<b>Near-miss reporting and investigation</b> is a hallmark of proactive safety culture. Near misses reveal latent system failures before they cause injury. Heinrich's Triangle shows that for every serious injury there are many minor incidents and many more near misses — addressing near misses prevents future accidents."},
+  {area:"OHS",q:"Psychological health and safety in the workplace is BEST addressed by:",opts:["Hiring employees with no history of mental health issues","Only addressing acute crises like violence","Creating a psychosocial risk-free environment and promoting mental health through programs, leadership, and culture","Providing extended health benefits that cover counselling"],ans:2,exp:"<b>CSA Standard Z1003</b> and the National Standard for Psychological Health and Safety identify 13 psychosocial workplace factors. A comprehensive approach includes: identifying and controlling psychosocial hazards, building a psychologically safe culture, promoting mental health proactively, and providing accommodation and support — not just crisis response."},
+  {area:"OHS",q:"Which of the following is a LEADING indicator of OHS performance?",opts:["Number of lost-time injuries","Workers' compensation costs","Number of safety audits and inspections completed","Frequency of injury claims"],ans:2,exp:"<b>Leading indicators</b> measure proactive, preventive safety activities (safety training completion rates, audit scores, near-miss reports, hazard identification rates) that predict future performance. <b>Lagging indicators</b> (injury rates, WCB costs, days lost) measure past failures after they have occurred. Best-practice OHS programs track both but emphasize leading indicators."},
+  {area:"OHS",q:"Under workers' compensation legislation, the 'no fault' principle means:",opts:["Workers cannot be blamed for their own injuries","Workers receive compensation without proving employer negligence, and employers are immune from civil suits","Employers are never held liable for workplace injuries","Compensation is only paid for permanent disabilities"],ans:1,exp:"Workers' compensation is built on the <b>Meredith Principles (Ontario, 1914):</b> collective liability (employers pool risk), no-fault compensation (injured workers receive benefits without proving negligence), employer immunity from civil suits for workplace injuries, and worker security through guaranteed benefits. Funded by employer premiums based on industry risk."},
+  {area:"OHS",q:"A JHSC (Joint Health and Safety Committee) is required in Ontario for workplaces with:",opts:["5 or more workers","10 or more workers","20 or more workers","50 or more workers"],ans:2,exp:"Under Ontario's OHSA, a <b>JHSC is mandatory in workplaces with 20 or more regularly employed workers.</b> Workplaces with 6–19 workers must have a Health and Safety Representative. The JHSC must have at least 50% worker representation and at least one certified member per worker and management side."},
+  {area:"OHS",q:"Duty to accommodate in disability management requires an employer to:",opts:["Modify the workplace or job to the point of undue hardship","Automatically provide unlimited leave","Transfer the employee to another company","Terminate employment after 12 months of illness"],ans:0,exp:"<b>Duty to accommodate</b> (Ontario Human Rights Code, Canadian Human Rights Act) requires employers to modify work arrangements — modified duties, schedule changes, ergonomic adjustments, assistive technology — to allow employees with disabilities (including mental health) to perform their work. The limit is <b>undue hardship,</b> assessed on: cost, health/safety impacts, and operational disruption."},
+
+  {area:"Labour",q:"A collective agreement MUST include which of the following?",opts:["A profit-sharing provision","A no-strike/no-lockout clause during the term","A clause requiring union membership for all employees","Details of the employer's benefits plan"],ans:1,exp:"Under Ontario's Labour Relations Act (LRA), a collective agreement must: (1) be for a term of not less than 1 year, (2) contain a grievance and arbitration procedure, and (3) include a <b>no-strike/no-lockout clause</b> during the term. These are statutory minimums — parties cannot contract out of them."},
+  {area:"Labour",q:"The 'duty to bargain in good faith' requires employers and unions to:",opts:["Reach a collective agreement","Meet and make genuine efforts to reach an agreement without surface bargaining","Accept all proposals from the other party","Avoid all work stoppages during negotiations"],ans:1,exp:"<b>Good faith bargaining</b> (LRA s.17) requires parties to: meet at reasonable times, disclose relevant information, genuinely consider proposals, and make reasonable efforts to reach an agreement. It prohibits 'surface bargaining' (appearing to negotiate without intent to agree). Critically, it does NOT require agreement — lawful impasses can occur."},
+  {area:"Labour",q:"Interest arbitration is used when:",opts:["A grievance cannot be resolved through the internal process","Management disciplines an employee during a strike","Parties cannot reach a collective agreement through negotiation","An employee is terminated and disputes just cause"],ans:2,exp:"<b>Interest arbitration</b> resolves bargaining disputes when parties cannot agree on new contract terms — an arbitrator imposes the terms of the agreement. <b>Rights (grievance) arbitration</b> resolves disputes about the interpretation, application, or alleged violation of an existing collective agreement. These are completely distinct processes."},
+  {area:"Labour",q:"During a legal strike in Ontario, the use of replacement workers is:",opts:["Freely permitted from any source","Prohibited under the Ontario Labour Relations Act","Only permitted for health and safety-critical positions","Permitted after workers have been on strike for more than 30 days"],ans:1,exp:"Ontario's Labour Relations Act <b>prohibits the use of replacement workers</b> hired specifically to replace lawfully striking or locked-out bargaining unit employees during a work stoppage. This 'anti-scab' provision (enacted 1993, maintained since) distinguishes Ontario from many Canadian and US jurisdictions where replacement workers are permitted."},
+  {area:"Labour",q:"A grievance procedure in a collective agreement typically ends with:",opts:["Mediation by the Ministry of Labour","Binding arbitration","A vote of the bargaining unit","A review by the employer's HR department"],ans:1,exp:"Grievance procedures follow sequential steps (employee with supervisor, HR, senior management) and end with <b>binding arbitration</b> if unresolved. Arbitration is mandatory under virtually all Canadian collective agreements — parties cannot strike or lockout over grievances; they must arbitrate. Arbitrators' decisions are final and binding on both parties."},
+  {area:"Labour",q:"The concept of 'just cause' for discipline and termination under a collective agreement means:",opts:["The employer has any legitimate business reason","Discipline must be proportionate, fair, and supported by clear evidence","The employer can terminate with reasonable notice","Employees must receive three warnings before termination"],ans:1,exp:"<b>Just cause</b> requires: a clear rule or standard exists; the employee knew it; it is reasonable; the employer enforced it consistently; the penalty is proportionate to the offence (progressive discipline). Arbitrators will reduce penalties that are disproportionate. Serious misconduct (theft, violence, fraud) can justify immediate termination without prior warnings."},
+  {area:"Labour",q:"Which union security clause requires all bargaining unit employees to pay union dues regardless of union membership?",opts:["Closed shop","Union shop","Rand formula (agency shop)","Open shop"],ans:2,exp:"The <b>Rand formula</b> (Justice Ivan Rand, Ford Motor Co. v. UAW, 1945) requires all bargaining unit employees to pay union dues as a condition of employment regardless of union membership, since all benefit from collective bargaining. In Ontario, the LRA mandates the Rand formula when it is negotiated into the collective agreement."},
+  {area:"Labour",q:"During collective bargaining, 'concession bargaining' refers to:",opts:["Unions giving up previously won benefits or wages to help the employer","Management making concessions to speed up agreement","Both parties making equal concessions","An arbitrator imposing concessions on both parties"],ans:0,exp:"<b>Concession bargaining</b> occurs in difficult economic conditions when unions agree to wage rollbacks, reduced benefits, frozen pension contributions, or relaxed work rules — typically in exchange for job security guarantees or to prevent plant closures. It reflects a shift in relative bargaining power toward management."},
+  {area:"Labour",q:"A 'wildcat strike' is defined as:",opts:["A legal strike after the collective agreement has expired","An unauthorized work stoppage violating the no-strike clause during the agreement's term","A strike approved by a government mediator","A legal strike in the public sector"],ans:1,exp:"A <b>wildcat strike</b> is an illegal work stoppage that occurs during the term of a collective agreement in violation of the mandatory no-strike clause. Unlike a legal strike (post-contract expiry, following required procedures and a strike vote), wildcat strikes expose the union to charges under the LRA and individual workers to discipline or termination."},
+  {area:"Labour",q:"In a certification vote, a union must typically receive what percentage of votes cast to be certified as bargaining agent?",opts:["A simple majority (50% + 1)","Two-thirds (66.67%)","75%","40%"],ans:0,exp:"Under Ontario's Labour Relations Act, a union requires a <b>simple majority (50% + 1) of valid votes cast</b> in a secret ballot certification vote to be certified as bargaining agent. Ontario moved from membership card-based certification to mandatory secret ballot voting in 1995, requiring this democratic threshold."},
+
+  {area:"Finance",q:"The fundamental balance sheet equation is:",opts:["Revenue − Expenses = Net Income","Assets = Liabilities + Shareholders' Equity","Cash + Investments = Total Assets","Gross Profit − Operating Expenses = EBITDA"],ans:1,exp:"<b>Assets = Liabilities + Shareholders' Equity</b> is the foundational accounting equation. Assets = everything the organization owns/controls. Liabilities = what it owes to creditors. Shareholders' equity = owner investment + retained earnings. Every balance sheet must balance on this equation by definition."},
+  {area:"Finance",q:"EBITDA stands for:",opts:["Earnings Before Taxes, Dividends, and Amortization","Earnings Before Interest, Taxes, Depreciation, and Amortization","Earnings Before Income Tax and Deferred Assets","Equity, Balance, Interest, Tax, Depreciation, Amortization"],ans:1,exp:"<b>EBITDA</b> = Earnings Before Interest, Taxes, Depreciation, and Amortization. It approximates operating cash flow by removing non-cash charges and financing/tax decisions, enabling comparison of operating performance across companies with different capital structures. HR professionals use EBITDA when building business cases for HR investments."},
+  {area:"Finance",q:"A new HRIS system costs $500,000 with a 5-year useful life and no residual value. Annual straight-line depreciation is:",opts:["$500,000 in year 1","$100,000 per year","$50,000 per year","Nothing — software is always expensed immediately"],ans:1,exp:"<b>Straight-line depreciation</b> = (Cost − Residual value) ÷ Useful life = ($500,000 − $0) ÷ 5 = <b>$100,000/year.</b> Capital assets are depreciated over their useful life, matching expense recognition to benefit delivery. HR professionals must distinguish capital expenditures (depreciated over time) from operating expenditures (expensed in the year incurred)."},
+  {area:"Finance",q:"Which financial statement shows an organization's revenues and expenses over a period of time?",opts:["Balance sheet","Income statement (profit & loss)","Cash flow statement","Statement of retained earnings"],ans:1,exp:"The <b>income statement (P&L)</b> reports financial performance over a period: Revenue − COGS = Gross Profit → Gross Profit − Operating Expenses = Operating Income → minus interest and taxes = Net Income. The balance sheet is a point-in-time snapshot. The cash flow statement shows actual cash movements."},
+  {area:"Finance",q:"Cost-benefit analysis for an HR initiative should:",opts:["Only include direct financial costs","Compare total quantifiable costs to total quantifiable benefits over a relevant time horizon","Ignore intangible benefits like morale or engagement improvement","Be completed only by the Finance department"],ans:1,exp:"<b>HR cost-benefit analysis</b> compares all relevant costs (direct, indirect, opportunity, transition) to all quantifiable benefits (productivity gains, turnover cost avoidance, quality improvement, absenteeism reduction) over a meaningful time horizon. Intangible benefits (morale, brand, engagement) are acknowledged but presented separately from the CBA calculation."},
+  {area:"Finance",q:"Working capital is calculated as:",opts:["Total Assets − Total Liabilities","Current Assets − Current Liabilities","Net Income / Total Revenue","Cash + Accounts Receivable"],ans:1,exp:"<b>Working capital</b> = Current Assets − Current Liabilities. It measures short-term liquidity — the organization's ability to meet near-term financial obligations. Positive working capital = healthy liquidity. Payroll, employee benefits payable, and vacation accruals are current liabilities — directly relevant to HR budget management."},
+  {area:"Finance",q:"A wellness program costs $150,000/year and saves $200,000/year in reduced absenteeism. The net benefit and ROI are:",opts:["Net benefit $350,000; ROI 233%","Net benefit $50,000; ROI 33%","Net benefit $150,000; ROI 100%","Net benefit $200,000; ROI 133%"],ans:1,exp:"<b>Net benefit</b> = $200,000 − $150,000 = <b>$50,000.</b> <b>ROI</b> = ($50,000 ÷ $150,000) × 100 = <b>33.3%.</b> This calculation framework is how HR professionals build credible business cases for health and wellness programs — quantifying return against total investment for finance and leadership audiences."},
+  {area:"Finance",q:"The concept of 'human capital' in organizational finance refers to:",opts:["The physical workspace and equipment employees use","The economic value of an employee's skills, knowledge, and experience","The replacement cost of an employee","The total compensation expenditure of the organization"],ans:1,exp:"<b>Human capital theory</b> (Gary Becker, 1964) holds that employees' knowledge, skills, abilities, and experience have measurable economic value and generate productive returns. Investments in human capital (training, development, health) produce returns through improved performance and reduced turnover. This frames HR as investment, not cost."},
+  {area:"Finance",q:"Which budget type starts from zero each period and requires justification for ALL expenditures?",opts:["Incremental budgeting","Rolling budget","Zero-based budgeting","Activity-based budgeting"],ans:2,exp:"<b>Zero-based budgeting (ZBB)</b> requires every dollar of spending to be justified from scratch each cycle regardless of historical spending. It eliminates inefficiencies embedded in prior-year budgets. Trade-off: very time-intensive. Incremental budgeting (adjusting last year's budget by a percentage) is simpler but can perpetuate legacy spending that no longer delivers value."},
+  {area:"Finance",q:"The payback period of an HR investment is:",opts:["The total profit generated over the investment's lifetime","The time required to recover the initial cost through returns or savings","The interest rate that makes the NPV of the investment zero","The annual return on investment expressed as a percentage"],ans:1,exp:"<b>Payback period</b> = Initial investment ÷ Annual savings (or benefit). It tells decision-makers how long until an investment pays for itself. HR example: a $120,000 HRIS generating $40,000/year in savings has a <b>3-year payback period.</b> Simple to communicate but ignores time value of money and returns beyond the payback date."},
+
+  {area:"HR Mgmt",q:"Strategic HRM (SHRM) is distinguished from traditional HRM primarily by:",opts:["A greater focus on payroll administration","Aligning HR practices with the organization's business strategy to create competitive advantage","Ensuring compliance with employment legislation","Reducing the cost of HR services"],ans:1,exp:"<b>SHRM</b> integrates HR practices with organizational strategy, viewing human capital as a source of sustained competitive advantage (resource-based view). Traditional HRM focuses on administrative/transactional functions. SHRM positions HR as a business partner in strategy formulation and execution, not just a policy-enforcement function."},
+  {area:"HR Mgmt",q:"The 'HR business partner' model (Ulrich) positions HR professionals as:",opts:["Administrative specialists focused on transactional tasks","Strategic partners, employee champions, change agents, and administrative experts","Compliance officers who enforce policies","Benefits administrators who manage total rewards"],ans:1,exp:"<b>Dave Ulrich's four-role HR model:</b> Strategic Partner (aligning HR to strategy), Administrative Expert (efficient, accurate HR processes), Employee Champion (advocating for employees' needs and development), Change Agent (facilitating and leading organizational transformation). Modern HR Business Partners integrate all four roles."},
+  {area:"HR Mgmt",q:"Which of the following BEST describes the concept of 'employer branding'?",opts:["Trademark protection for the company's name","The organization's reputation as an employer and the value proposition offered to current and prospective employees","Marketing the company's products to customers","A compensation benchmarking exercise"],ans:1,exp:"<b>Employer branding</b> is the organization's identity and reputation as an employer — encompassing culture, values, development opportunities, work environment, and the Employee Value Proposition (EVP). A compelling employer brand reduces cost-per-hire, improves quality of applicants, and increases retention by attracting well-aligned employees."},
+  {area:"HR Mgmt",q:"A performance management system should PRIMARILY be designed to:",opts:["Document reasons for termination","Identify high-potential employees for compensation increases","Align individual goals with organizational objectives and support continuous development","Rank all employees for layoff decisions"],ans:2,exp:"Effective performance management is a <b>forward-looking, development-oriented continuous process</b> that aligns individual effort and goals with organizational strategy through cascading objectives, provides regular feedback, and identifies development needs. When used primarily for administrative decisions (pay, layoffs), it loses effectiveness as a development and alignment tool."},
+  {area:"HR Mgmt",q:"Management by Objectives (MBO) is a performance management approach where:",opts:["Managers observe employees continuously and rate their behaviours","Managers unilaterally set objectives for employees","Managers and employees collaboratively set specific, measurable goals and review performance against them","Managers rate employees on a forced distribution curve"],ans:2,exp:"<b>MBO (Peter Drucker, 1954)</b> involves collaborative manager-employee goal-setting using SMART criteria, with clear measurement indicators and regular check-ins. The participatory element increases goal commitment and clarity. Limitation: focuses primarily on what is measurable, potentially neglecting important qualitative behaviours."},
+  {area:"HR Mgmt",q:"The concept of 'psychological safety' (Amy Edmondson) refers to:",opts:["The absence of physical workplace hazards","A shared belief that one can speak up, take risks, and make mistakes without fear of punishment or humiliation","Confidentiality of employee mental health records","Physical security measures protecting employees"],ans:1,exp:"<b>Psychological safety</b> (Edmondson, 1999) is the shared belief that the team/organization is safe for interpersonal risk-taking — speaking up, questioning, admitting mistakes. Google's <b>Project Aristotle</b> identified it as the single most important factor in high-performing teams. It drives innovation, learning, inclusion, and engagement."},
+  {area:"HR Mgmt",q:"'Talent management' in SHRM refers to:",opts:["Managing the HR information technology platform","The integrated set of processes for attracting, developing, engaging, retaining, and transitioning talent to meet current and future organizational needs","Compensation benchmarking and job evaluation","Managing benefits administration"],ans:1,exp:"<b>Talent management</b> is an integrated, end-to-end strategic approach spanning: workforce planning, employer branding, recruitment, onboarding, performance management, learning and development, succession planning, engagement, and retention — all aligned to organizational strategy and the future capability requirements of the business."},
+  {area:"HR Mgmt",q:"An organization implements an employee engagement survey. The MOST important next step is:",opts:["Sharing results only with the board of directors","Analysing results, sharing them transparently with employees, and committing to specific action plans","Filing the results for future benchmarking","Comparing scores only to industry benchmarks"],ans:1,exp:"Survey credibility and effectiveness require <b>closing the loop:</b> share results transparently (even unflattering ones), involve employees in identifying root causes, and commit to specific, time-bound, visible actions. 'Survey fatigue' — surveying without meaningful follow-through — is more damaging to trust and engagement than not surveying at all."},
+  {area:"HR Mgmt",q:"HR analytics (people analytics) adds value to organizations by:",opts:["Replacing HR judgment with algorithmic decision-making","Using data and statistical analysis to provide evidence-based insights that improve HR and business decisions","Automating all HR administrative processes","Tracking employee social media activity"],ans:1,exp:"<b>HR analytics</b> involves systematic collection and analysis of workforce data to identify patterns, predict outcomes, and inform better decisions — e.g., predicting voluntary turnover, identifying drivers of high performance, measuring training ROI, optimizing workforce planning. It elevates HR from intuition-based to evidence-based practice, increasing strategic credibility."},
+  {area:"HR Mgmt",q:"In organizational design, a 'matrix structure' involves:",opts:["All employees reporting to a single functional leader","Employees reporting to both a functional manager and a project/product manager simultaneously","A deeply hierarchical structure with many layers of management","Fully self-organizing teams with no formal reporting lines"],ans:1,exp:"A <b>matrix structure</b> combines functional (Finance, HR, IT) and divisional (product, project, geography) reporting lines, creating dual authority relationships. It improves cross-functional coordination and resource sharing but introduces role ambiguity, dual accountability challenges, and potential for conflicting priorities. HR's role is to support leaders and employees in navigating the complexity."}
+];
+
+let idx=0, filtered=[...QS], answers={}, mode='study', wrongFilter=false;
+
+function setMode(m){
+  mode=m;
+  document.getElementById('mo-study').classList.toggle('active',m==='study');
+  document.getElementById('mo-exam').classList.toggle('active',m==='exam');
+  document.getElementById('mode-hint').textContent=m==='study'?'Answers shown immediately after selecting':'Explanations hidden until you reveal them';
+  renderQ();
+}
+
+function filterArea(area){
+  wrongFilter=false;
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  const el=document.getElementById(area==='all'?'f-all':'f-'+area);
+  if(el)el.classList.add('active');
+  filtered=area==='all'?[...QS]:QS.filter(q=>q.area===area);
+  idx=0; renderQ();
+}
+
+function reviewWrong(){
+  const wrong=QS.map((q,i)=>({q,i})).filter(x=>answers[x.i]!==undefined&&answers[x.i]!==QS[x.i].ans);
+  if(!wrong.length){alert('No wrong answers yet!');return;}
+  wrongFilter=true;
+  filtered=wrong.map(x=>x.q);
+  idx=0;
+  document.getElementById('result-screen').style.display='none';
+  document.getElementById('exam-screen').style.display='block';
+  window.scrollTo(0,0);
+  renderQ();
+}
+
+function renderQ(){
+  const c=document.getElementById('q-container');
+  if(!filtered.length){c.innerHTML='<div class="empty-state"><div class="big">🔍</div><p>No questions match this filter.</p></div>';return;}
+  const q=filtered[idx];
+  const qKey=QS.indexOf(q);
+  const ua=answers[qKey];
+  const done=ua!==undefined;
+  const pct=Math.max(1,Math.round(((idx+1)/filtered.length)*100));
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-label').textContent='Question '+(idx+1)+' of '+filtered.length+(wrongFilter?' (wrong answers review)':'');
+  document.getElementById('prog-pct').textContent=pct+'%';
+  const L=['A','B','C','D'];
+  let opts=q.opts.map((o,i)=>{
+    let cls='opt'+(done?' locked':'');
+    if(done){if(i===q.ans)cls+=' correct';else if(i===ua)cls+=' incorrect';}
+    return`<button class="${cls}" onclick="pick(${qKey},${i})"><span class="opt-badge">${L[i]}</span><span>${o}</span></button>`;
+  }).join('');
+  const sb=done?(ua===q.ans?'<span class="badge b-ok">✓ Correct</span>':'<span class="badge b-err">✗ Incorrect — answer is '+L[q.ans]+'</span>'):'';
+  const expCls=done&&mode==='study'?'vis':'';
+  const btnCls=done&&mode==='exam'?'vis':'';
+  c.innerHTML=`<div class="q-card">
+    <div class="q-meta"><span class="badge b-num">Q${idx+1}/${filtered.length}</span><span class="badge b-area">${q.area}</span>${sb}</div>
+    <p class="q-text">${q.q}</p>
+    <div class="options">${opts}</div>
+    <div class="explanation ${expCls}" id="exp">💡 <b>Explanation:</b> ${q.exp}</div>
+    <button class="showexp-btn ${btnCls}" onclick="document.getElementById('exp').classList.add('vis');this.style.display='none'">💡 Show explanation</button>
+  </div>`;
+  updateSB();
+}
+
+function pick(qKey,i){
+  if(answers[qKey]!==undefined)return;
+  answers[qKey]=i;
+  renderQ();
+}
+
+function nextQ(){if(idx<filtered.length-1){idx++;renderQ();}else{alert('You have reached the last question! Click "Results" to see your score.');}}
+function prevQ(){if(idx>0){idx--;renderQ();}}
+
+function updateSB(){
+  const tot=Object.keys(answers).length;
+  const ok=Object.keys(answers).filter(k=>answers[k]===QS[k].ans).length;
+  const bad=tot-ok;
+  document.getElementById('sb-answered').textContent=tot;
+  document.getElementById('sb-correct').textContent=ok;
+  document.getElementById('sb-wrong').textContent=bad;
+  document.getElementById('sb-score').textContent=tot>0?Math.round((ok/tot)*100)+'%':'—';
+}
+
+function showResults(){
+  const tot=Object.keys(answers).length;
+  if(!tot){alert('Answer some questions first, then click Results!');return;}
+  const ok=Object.keys(answers).filter(k=>answers[k]===QS[k].ans).length;
+  const pct=Math.round((ok/tot)*100);
+  document.getElementById('r-pct').textContent=pct+'%';
+  document.getElementById('r-frac').textContent=ok+' correct out of '+tot+' questions answered';
+  let icon,msg,cls;
+  if(pct>=75){icon='🏆';msg='Outstanding! You are well on your way to passing the CHRL-KE!';cls='rpill-pass';}
+  else if(pct>=65){icon='💪';msg='Great progress — keep drilling your weak areas and you will pass!';cls='rpill-warn';}
+  else if(pct>=50){icon='📚';msg='Good foundation — focus on the areas marked red below.';cls='rpill-warn';}
+  else{icon='🔁';msg='Keep studying — review each explanation carefully and practice daily.';cls='rpill-fail';}
+  document.getElementById('r-icon').textContent=icon;
+  document.getElementById('r-pill').textContent=msg;
+  document.getElementById('r-pill').className='result-pill '+cls;
+  const areas=[...new Set(QS.map(q=>q.area))];
+  let html='';
+  areas.forEach(area=>{
+    const qs=QS.map((q,i)=>({q,i})).filter(x=>x.q.area===area);
+    const done=qs.filter(x=>answers[x.i]!==undefined);
+    const corr=done.filter(x=>answers[x.i]===QS[x.i].ans).length;
+    const p=done.length>0?Math.round((corr/done.length)*100):null;
+    const color=p===null?'#9ca3af':p>=70?'#1a6b4a':p>=50?'#b36b00':'#b83030';
+    const label=p!==null?`${p}% (${corr}/${done.length})`:'Not attempted';
+    html+=`<div class="arow">
+      <span class="arow-name">${area}</span>
+      <div class="arow-bar-track"><div class="arow-bar" style="width:${p||0}%;background:${color}"></div></div>
+      <span class="arow-score" style="color:${color}">${label}</span>
+    </div>`;
+  });
+  document.getElementById('r-breakdown').innerHTML=html;
+  document.getElementById('exam-screen').style.display='none';
+  document.getElementById('result-screen').style.display='block';
+  window.scrollTo(0,0);
+}
+
+function backToExam(){
+  document.getElementById('exam-screen').style.display='block';
+  document.getElementById('result-screen').style.display='none';
+  window.scrollTo(0,0);
+}
+
+function resetAll(){
+  if(!confirm('Reset all your answers and start the exam fresh?'))return;
+  answers={};idx=0;wrongFilter=false;
+  filtered=[...QS];
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById('f-all').classList.add('active');
+  document.getElementById('exam-screen').style.display='block';
+  document.getElementById('result-screen').style.display='none';
+  renderQ();updateSB();
+  window.scrollTo(0,0);
+}
+
+renderQ();
+</script>
+</body>
+</html>
